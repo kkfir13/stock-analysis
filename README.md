@@ -33,6 +33,10 @@
 
 The bundled workflow skills select relevant tools, preserve source/as-of dates, distinguish observed financial statements from valuation-model outputs, and explicitly flag unavailable or stale evidence. A request that invokes several tools may consume more than one unit of the user's research allowance.
 
+## ValuEdge Quant context
+
+Supported stock research responses can include **ValuEdge Quant** scores for **Safety, Quality, Value, Growth and Momentum**, plus the weighted **Opportunity Score**. Ask for the available score date and coverage alongside the valuation or financial evidence. Scores can be missing; never fill them with zero or infer an investment recommendation. Availability depends on the security, response and account.
+
 ## How to install Stock Analysis in Claude
 
 1. Install the **Stock Analysis by ValuEdge** plugin from its Claude listing **if published**, or use a supported developer-plugin installation method for this repository. A public GitHub repo alone does not mean a directory listing is approved.
